@@ -9,9 +9,17 @@ A Java Swing desktop application for managing a personal collection of books and
 
 Open the project in IntelliJ IDEA with JDK 17 or newer, then run `com.library.Main`. The library window opens on the Swing event thread.
 
+## Running the smoke tests
+
+In IntelliJ IDEA, run `com.library.LibrarySmokeTest` from the `test` source folder. The checks cover input validation, search, borrow/return, type-safe updates, and persistence.
+
 ## Screenshot
 
 ![Personal Library Manager running](docs/screenshot.png)
+
+## UML Class Diagram
+
+![UML class diagram](docs/uml.png)
 
 ## Reflection
 
